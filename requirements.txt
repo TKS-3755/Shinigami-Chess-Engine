@@ -1,0 +1,7 @@
+python-chess>=1.10
+# optional extras
+numpy        # NNUE evaluator
+openai       # LLM move commentary (needs OPENAI_API_KEY)
+pyttsx3      # text-to-speech
+deap         # genetic tuning (--tune)
+torch        # NNUE training scaffold
